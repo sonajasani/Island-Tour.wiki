@@ -20,3 +20,6 @@
 * Users can update their own ratings and comments on the review.
 * Users can delete their own reviews.
 
+-----
+## BONUS FEATURE
+* Google-Map API
