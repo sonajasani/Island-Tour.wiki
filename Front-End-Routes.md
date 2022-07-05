@@ -19,6 +19,21 @@
 ## Bookings:
    * GET /bookings
       * Displays all of the Resorts.
-   * GET /bookings
+   * POST /bookings/new
+      * Making (creating) new Bookings.
+   * PUT /bookings/bookingsId
+      * Editing  the Bookings.
+   * DELETE /bookings/bookingsId
+      * Delete Bookings.
+
+## Reviews:
+   * GET /reviews
       * Displays all of the Resorts.
+   * POST /reviews/new
+      * Post new Reviews.
+   * PUT /review/reviewId
+      * Editing the Reviews.
+   * DELETE /review/reviewId
+      * Delete the Reviews.
+
 
