@@ -22,3 +22,14 @@ This web app uses the following API routes to dynamically update the page to cre
    * DELETE /api/bookings/:bookingId
 * Logged in user can edit their booking.
    * PUT /api/bookings/:bookingId
+
+
+## Reviews API:
+* A logged in user should be able to view all reviews for a Resort.
+   * GET /api/reviews
+* A logged in user should be able to create a review on Resorts. 
+   * POST /api/reviews
+* A logged in user who created a review should be able to edit a review.
+   * DELETE /api/reviews/:reviewId
+* A logged in user who owns/created a review should be able to delete a review.
+   * PUT /api/reviews/:reviewId
