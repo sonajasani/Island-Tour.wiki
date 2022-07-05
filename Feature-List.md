@@ -3,14 +3,15 @@
 * Logged in Users should be able to sign up, log in, and sign out.
 * Users can browse the site without being authenticated (as Demo User), but some actions will be restricted.
 
+
 ## 2. Hosting on Heroku
+
 
 ## 3. Resorts
 * Logged in Users can post (create) their own Resort.
 * Logged in Users can view (GET) all of the Resorts available for stay upon logging in.
 * Logged in Users who have posted Resorts can UPDATE their posts.
 * Logged in Users who have posted Resorts can DELETE their own posts.
-
 
 
 ## 4. Bookings
