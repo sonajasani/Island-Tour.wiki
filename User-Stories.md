@@ -82,7 +82,7 @@
 
 ***
 
-# Post a dog park review:
+# Post a Resort review:
 
 ## Create
 * As a logged in user I can leave a review of a Resort on the site so that others have my thoughts of the Resorts available to them
@@ -108,6 +108,34 @@
 
 
 ***
+
+# Booking for the Resort:
+
+## Create
+* As a logged in user I can book a stay for a Resort on the site 
+
+**Acceptance Criteria**
+* There should be a 'Book a Resort' button available to me only as a logged in user
+
+## Update
+* As a logged in user I can edit my booking for a Resort according to my convience.
+
+**Acceptance Criteria**
+* There should be an edit button associated with only bookings I have made
+* If I click on the edit button I should be taken to a form in which to edit my booking
+* When I save my edit the new booking the Bookings page will show my new booking info for the Resort upon refresh
+
+## Delete
+* As a logged in user I can delete my bookings for a Resort if I have changed my mind.
+
+**Acceptance Criteria**
+* There should be a delete button associated with only bookings I have created
+* If I click on the delete button I should receive a message asking if I am sure I want to delete my booking
+* If I confirm deletion, my booking should be removed from the Bookings page.
+
+
+***
+
 
 # Search for a Resort:
 
