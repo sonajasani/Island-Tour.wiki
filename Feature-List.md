@@ -21,6 +21,10 @@
 * Logged in users can DELETE current bookings.
 
 
+## 5. User Profile
+* Logged in users can update their profile info.
+* Logged in users can delete their account with the site.
+
 -----
 ## BONUS FEATURE
 * Google-Map API
