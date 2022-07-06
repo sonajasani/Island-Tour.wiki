@@ -60,7 +60,52 @@
 ***
 
 # Create a new Resort:
+## Create
+* As a logged in user I can add a Resort so that I can contribute to the site and share my Resorts with other users.
+
+**Acceptance Criteria**
+* There should be a button that will take me to a form for creating a new Resort entry
+* The form should clearly indicate what information is necessary
+* If the form is submitted with invalid data, the form should re-render with error messages
+* If the form is submitted correctly I should be redirected to the Resorts page
+
+## Update
+* As a logged in user I can edit a Resort I have added to the database so that current information about the Resort is up to date
+
+**Acceptance Criteria**
+* There should be a button that will take me to a form for editing a Resort entry
+* The form should have the same fields available as creating a new Resort entry
+* There should be a button on the form to cancel without making changes that will redirect to the Resorts page.
+* If the form is submitted with invalid data, the form should re-render with error messages
+* If the form is submitted correctly I should be redirected to the Resorts page
 
 
+***
 
+# Post a dog park review:
+
+## Create
+* As a logged in user I can leave a review of a Resort on the site so that others have my thoughts of the Resorts available to them
+
+**Acceptance Criteria**
+* There should be a 'Leave a Review' button available to me only as a logged in user
+
+## Update
+* As a logged in user I can edit my review of a Resort so that it can more accurately relay my current thoughts on a Resort
+
+**Acceptance Criteria**
+* There should be an edit button associated with only reviews I have written
+* If I click on the edit button I should be taken to a form in which to edit my review
+* When I save my edit the new review the Resorts page will show my new review of the Resort upon refresh
+
+## Delete
+* As a logged in user I can delete my review of a Resort so that it is no longer available to anyone if I have changed my mind.
+
+**Acceptance Criteria**
+* There should be a delete button associated with only reviews I have written
+* If I click on the delete button I should receive a message asking if I am sure I want to delete my review
+* If I confirm deletion my review should be removed from the Resorts page without redirecting the page
+
+
+***
 
