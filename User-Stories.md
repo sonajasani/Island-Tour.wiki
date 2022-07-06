@@ -109,3 +109,16 @@
 
 ***
 
+# Search for a Resort:
+
+## Read
+* As a user I can enter in a name of a Resort to be taken to that Resort page so I can see it's related information
+
+**Acceptance Criteria**
+* There should be a search bar available to me on the Resorts page with an associated submit button
+* When the submit button is pressed, if the Resort name in the search bar is valid it should take me to that Resorts page.
+* If the Resort name is not valid I should get an error message that alerts me the park is not found
+
+
+
+
